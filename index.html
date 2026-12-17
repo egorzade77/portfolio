@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Егор Заудин — портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg site-nav">
+    <div class="container-fluid nav-inner">
+
+      <a class="navbar-brand" href="#">Егор</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Открыть меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">Обо мне</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Что я делаю</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Связаться</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-lg-6">
+          <div class="hero-text">
+            <p class="hero-hi">Привет, я</p>
+            <h1>Егор Заудин</h1>
+            <p class="hero-role">Начинающий разработчик</p>
+
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#contact" class="btn btn-green">Связаться</a>
+              <a href="#about" class="btn btn-ghost">Подробнее</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <img src="img/photo.jpg" alt="Егор Заудин" class="hero-photo">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">Обо мне</h2>
+
+      <p class="about-text">
+        Учусь на втором курсе по специальности программист. Верстаю сайты на HTML, CSS
+        и Bootstrap, разбираюсь в JavaScript. К каждому макету подхожу внимательно: проверяю
+        отступы, шрифты и то, как страница выглядит на телефоне. Начинал с простых страниц
+        по видеоурокам, сейчас пробую делать лендинги и небольшие проекты. Портфолио пока
+        небольшое, но всё в нём сделано руками.
+      </p>
+
+      <div class="row text-center about-info">
+
+        <div class="col-6 col-lg-3 about-item">
+          <div class="about-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="3.6"/>
+              <path d="M4.5 20.5c0-3.9 3.4-6.5 7.5-6.5s7.5 2.6 7.5 6.5"/>
+            </svg>
+          </div>
+          <h3>Имя</h3>
+          <p>Егор Заудин</p>
+        </div>
+
+        <div class="col-6 col-lg-3 about-item">
+          <div class="about-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5.5" width="18" height="13" rx="2"/>
+              <path d="m3.5 7 8.5 6 8.5-6"/>
+            </svg>
+          </div>
+          <h3>Email</h3>
+          <p>zaudinea@icloud.com</p>
+        </div>
+
+        <div class="col-6 col-lg-3 about-item">
+          <div class="about-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 21s6.5-5.8 6.5-11a6.5 6.5 0 1 0-13 0C5.5 15.2 12 21 12 21z"/>
+              <circle cx="12" cy="10" r="2.4"/>
+            </svg>
+          </div>
+          <h3>Город</h3>
+          <p>Россия</p>
+        </div>
+
+        <div class="col-6 col-lg-3 about-item">
+          <div class="about-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6.6 3.5h3l1.5 4-2 1.5a12 12 0 0 0 5.4 5.4l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/>
+            </svg>
+          </div>
+          <h3>Телефон</h3>
+          <p>+7 (900) 067-09-69</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="container">
+      <h2 class="section-title">Что я делаю</h2>
+
+      <div class="row gx-lg-5 service-row">
+
+        <div class="col-lg-4">
+          <div class="service-card h-100">
+            <svg class="service-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+              <path d="M24 3 44 14.5v19L24 45 4 33.5v-19L24 3z"/>
+              <path d="M19 18l-6 6 6 6M29 18l6 6-6 6" stroke-linecap="round"/>
+            </svg>
+            <h3>Веб-разработка</h3>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="service-card h-100">
+            
+            <span class="dev-badge">DEV</span>
+            <h3>Вёрстка по макету</h3>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="service-card h-100">
+            <svg class="service-icon" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+              <path d="M24 3 44 14.5v19L24 45 4 33.5v-19L24 3z"/>
+              <path d="M24 15 33 20v10l-9 5-9-5V20l9-5z"/>
+            </svg>
+            <h3>Учебные проекты</h3>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="skills">
+    <div class="container">
+      <h2 class="section-title">Мои навыки</h2>
+
+      <div class="skills-card">
+        <div class="row text-center">
+
+          <div class="col-6 col-lg-3">
+            <div class="skill-num">60%</div>
+            <p class="skill-label">HTML</p>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <div class="skill-num">40%</div>
+            <p class="skill-label">CSS</p>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <div class="skill-num">20%</div>
+            <p class="skill-label">JavaScript</p>
+          </div>
+
+          <div class="col-6 col-lg-3">
+            <div class="skill-num">0%</div>
+            <p class="skill-label">PHP</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Связаться</h2>
+
+      <form class="contact-form row gx-4 gy-3 needs-validation" novalidate>
+
+        <div class="col-md-6">
+          <label for="name">Имя</label>
+          <input type="text" class="form-control" id="name" name="name" required>
+          <div class="invalid-feedback">Введите имя</div>
+        </div>
+
+        <div class="col-md-6">
+          <label for="lastname">Фамилия</label>
+          <input type="text" class="form-control" id="lastname" name="lastname">
+        </div>
+
+        <div class="col-md-6">
+          <label for="email">Email</label>
+          <input type="email" class="form-control" id="email" name="email" required>
+          <div class="invalid-feedback">Введите email</div>
+        </div>
+
+        <div class="col-md-6">
+          <label for="phone">Телефон</label>
+          <input type="tel" class="form-control" id="phone" name="phone">
+        </div>
+
+        <div class="col-12">
+          <textarea class="form-control" id="message" name="message" rows="4" placeholder="Сообщение" aria-label="Сообщение" required></textarea>
+          <div class="invalid-feedback">Напишите сообщение</div>
+        </div>
+
+        <div class="col-12 text-center">
+          <button type="submit" class="btn btn-green">Отправить</button>
+          <p class="form-success" id="formSuccess" hidden>Сообщение отправлено.</p>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+     Егор Заудин, 2026
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
